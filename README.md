@@ -49,8 +49,24 @@ David Nyman
 
 This work was conducted within the Flexible Clean Propulsion Technologies (Flex-CPT) project.
 
-This repository builds upon the sOED framework developed by Shen and Huan, available at github.com/wgshen/sOED.
+This repository builds upon the sequential optimal
+experimental design (sOED) framework developed by
+Shen and Huan.
 
-The original implementation has been adapted and extended as part of my master's thesis at Åbo Akademi University, with particular emphasis on experimental design criteria, reward functions, policy training and numerical evaluation of learned experimental designs.
+Original repository:
+[wgshen/sOED](https://github.com/wgshen/sOED)
 
-The original codebase is distributed under the MIT License.
+The original implementation was adapted and extended
+as part of my master's thesis, *Policy Gradient
+Reinforcement Learning for Bayesian Sequential
+Optimal Experimental Design*, at Åbo Akademi University.
+
+The modifications focus on experimental design criteria,
+reward functions, policy training, numerical evaluation
+and visualization of learned experimental designs.
+
+## License
+
+This repository contains code derived from the original
+sOED framework, which is distributed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
