@@ -1,6 +1,13 @@
 import numpy as np
 from .utils import *
 
+# Based on the sOED framework developed by Shen and Huan.
+# Original source: https://github.com/wgshen/sOED
+#
+# Modified by David Nyman (2026) as part of a master's
+# thesis at Åbo Akademi University.
+#
+# See LICENSE for licensing information.
 
 class SOED(object):
     """Base class for sequential optimal experimental design with independent Gaussian priors.
