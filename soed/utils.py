@@ -2,6 +2,13 @@ import numpy as np
 import torch
 import torch.nn as nn
 
+# Based on the sOED framework developed by Shen and Huan.
+# Original source: https://github.com/wgshen/sOED
+#
+# Modified by David Nyman (2026) as part of a master's
+# thesis at Åbo Akademi University.
+#
+# See LICENSE for licensing information.
 
 # Construct neural network
 class Net(nn.Module):
