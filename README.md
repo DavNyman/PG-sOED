@@ -65,6 +65,19 @@ The modifications focus on experimental design criteria,
 reward functions, policy training, numerical evaluation
 and visualization of learned experimental designs.
 
+## References
+
+Shen, W. and Huan, X. (2023).
+Bayesian sequential optimal experimental design for
+nonlinear models using policy gradient reinforcement
+learning.
+*Computer Methods in Applied Mechanics and Engineering*,
+416, 116304.
+
+- [Published article](https://doi.org/10.1016/j.cma.2023.116304)
+- [arXiv preprint](https://arxiv.org/abs/2110.15335)
+- [Original source code](https://github.com/wgshen/sOED)
+
 ## License
 
 This repository contains code derived from the original
