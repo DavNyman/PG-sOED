@@ -48,3 +48,9 @@ David Nyman
 ## Acknowledgements
 
 This work was conducted within the Flexible Clean Propulsion Technologies (Flex-CPT) project.
+
+This repository builds upon the sOED framework developed by Shen and Huan, available at github.com/wgshen/sOED.
+
+The original implementation has been adapted and extended as part of my master's thesis at Åbo Akademi University, with particular emphasis on experimental design criteria, reward functions, policy training and numerical evaluation of learned experimental designs.
+
+The original codebase is distributed under the MIT License.
