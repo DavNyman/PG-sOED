@@ -1,0 +1,6 @@
+numpy 2.6.0
+scipy 1.18.1
+torch 2.16.0
+matplotlib 3.11.2
+plotly 7.3.0
+kaleido 1.5.2

@@ -1,0 +1,50 @@
+# Policy Gradient Reinforcement Learning for Bayesian Sequential Optimal Experimental Design
+
+This repository contains the Python implementation and numerical examples accompanying my master's thesis, *Policy Gradient Reinforcement Learning for Bayesian Sequential Optimal Experimental Design*.
+
+The implementation combines Bayesian experimental design with deterministic policy gradient reinforcement learning to optimize sequences of experiments.
+
+## Numerical examples
+
+- **Example 1:** Linear observation model without experimental costs.
+- **Example 2:** Linear observation model with design-dependent experimental costs.
+- **Example 3:** Quadratic observation model with ten unknown parameters and fifteen sequential experiments.
+
+## Installation
+
+Clone the repository:
+
+git clone https://github.com/DavNyman/PG-sOED.git
+cd PG-sOED
+
+
+Install the required Python packages:
+
+pip install -r requirements.txt
+
+
+## Running the examples
+
+Execute the following commands from the repository root:
+
+python -m examples.example_1
+python -m examples.example_2
+python -m examples.example_3
+
+Each example trains and assesses a policy and generates the corresponding numerical results and figures.
+
+## Reproducibility
+
+The experimental configurations, network architectures and training parameters are specified in the individual example scripts.
+
+Observation scaling is specified in `pg_soed.py` and should be adjusted according to the instructions for each example.
+
+Numerical results may vary depending on random initialization, package versions and computational environment.
+
+## Author
+
+David Nyman
+
+## Acknowledgements
+
+This work was conducted within the Flexible Clean Propulsion Technologies (Flex-CPT) project.
